@@ -1,0 +1,6 @@
+.env
+sample_response.json
+logs/
+__pycache__/
+*.sql
+*.pyc

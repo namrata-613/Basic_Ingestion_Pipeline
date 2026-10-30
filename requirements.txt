@@ -1,0 +1,7 @@
+requests
+python-dotenv
+pandas
+sqlalchemy
+pymysql
+cryptography
+schedule
